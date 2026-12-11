@@ -1,0 +1,846 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<title>MY 2027: Make It Happen Night | Garima | #TeamGemini</title>
+<meta name="description" content="Join Garima, Google Student Ambassador, for MY 2027: Make It Happen Night. Plan your year with Gemini, create a vision board with Nano Banana and make a motivational track with Lyria.">
+<meta property="og:title" content="MY 2027: Make It Happen Night">
+<meta property="og:description" content="Imagine it. Create it. Make it happen. Join us online on 15 December 2026 at 7 PM IST.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --blue:#4285F4;--red:#EA4335;--yellow:#FBBC04;--green:#34A853;
+  --purple:#9B72CB;--ink:#10131a;--muted:#5b6475;
+  --line:#e6e9f0;--soft:#f5f8ff;
+  --grad:linear-gradient(90deg,#4285F4,#34A853 28%,#FBBC04 52%,#EA4335 76%,#9B72CB);
+  --radius:22px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:85px}
+body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:white;line-height:1.6;overflow-x:hidden}
+h1,h2,h3,.display{font-family:Outfit,Inter,sans-serif;line-height:1.08;letter-spacing:-.025em}
+a{color:inherit;text-decoration:none}
+button{font:inherit}
+.wrap{width:min(1120px,92%);margin:auto}
+.grad-text{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;background-size:200% 100%;animation:shift 8s linear infinite}
+@keyframes shift{to{background-position:200% 0}}
+.frame{position:fixed;inset:0;border:3px solid transparent;border-image:linear-gradient(135deg,#4285F4,#4285F4 55%,#FBBC04 80%,#EA4335) 1;pointer-events:none;z-index:50}
+nav{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.9);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;min-height:68px;gap:15px}
+.brand{display:flex;align-items:center;gap:10px;font-family:Outfit;font-weight:800;font-size:1.08rem}
+.brand img{
+  height:30px;
+  width:30px;
+  object-fit:contain;
+  flex:none;
+}
+.links{display:flex;gap:22px;font-weight:500;font-size:.9rem;color:var(--muted)}
+.links a:hover{color:var(--blue)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 23px;border-radius:999px;font-weight:700;font-family:Outfit;font-size:1rem;border:0;cursor:pointer;transition:transform .2s,box-shadow .2s;text-align:center}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:var(--blue);color:#fff;box-shadow:0 10px 26px -8px rgba(66,133,244,.7)}
+.btn-ghost{background:white;border:1.5px solid var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--blue)}
+.btn-dark{background:var(--ink);color:white}
+@media(max-width:820px){.links{display:none}.nav-in{min-height:62px}}
+.hero{position:relative;padding:76px 0 86px;overflow:hidden}
+.blob{position:absolute;border-radius:50%;filter:blur(70px);opacity:.35;z-index:-1}
+.b1{width:420px;height:420px;background:#cfe0ff;top:-80px;right:-80px}
+.b2{width:340px;height:340px;background:#ffe8a8;bottom:-60px;left:-60px}
+.b3{width:300px;height:300px;background:#f9d0cc;top:40%;left:40%;opacity:.22}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:8px;background:var(--soft);border:1px solid #dbe6ff;color:#2a56c6;padding:7px 15px;border-radius:999px;font-weight:700;font-size:.83rem;margin-bottom:22px}
+.pill i{width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 0 0 rgba(52,168,83,.6);animation:ping 1.8s infinite}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(52,168,83,0)}100%{box-shadow:0 0 0 0 rgba(52,168,83,0)}}
+.hero h1{font-size:clamp(2.7rem,7vw,5.6rem);font-weight:900}
+.hero h1 small{display:block;font-size:.45em;font-weight:600;margin-bottom:8px}
+.hero .lead{font-size:1.15rem;color:var(--muted);max-width:570px;margin:24px 0 30px}
+.cta-row{display:flex;gap:12px;flex-wrap:wrap}
+.event-meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:25px}
+.meta{border:1px solid var(--line);background:#fff;border-radius:13px;padding:10px 14px;font-size:.87rem;font-weight:600}
+.count{display:flex;gap:10px;margin-top:28px;flex-wrap:wrap}
+.cell{background:#fff;border:1px solid var(--line);border-radius:15px;padding:10px 15px;min-width:76px;text-align:center;box-shadow:0 8px 24px -14px rgba(16,19,26,.25)}
+.cell b{display:block;font-family:Outfit;font-size:1.8rem}
+.cell span{font-size:.7rem;text-transform:uppercase;letter-spacing:.1em;color:var(--muted)}
+.soon{margin-top:25px;color:var(--muted);font-weight:600}
+.hero-art{position:relative;aspect-ratio:1;display:grid;place-items:center}
+.star{width:78%;animation:float 6s ease-in-out infinite;filter:drop-shadow(0 30px 40px rgba(66,133,244,.35))}
+@keyframes float{50%{transform:translateY(-16px) rotate(4deg)}}
+.chip{position:absolute;background:#fff;border:1px solid var(--line);padding:10px 16px;border-radius:16px;font-weight:700;font-family:Outfit;box-shadow:0 14px 30px -14px rgba(16,19,26,.35);animation:float 7s ease-in-out infinite}
+.c1{top:6%;left:0}.c2{top:46%;right:-2%;animation-delay:-2s}.c3{bottom:6%;left:8%;animation-delay:-4s}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr}.hero-art{max-width:370px;margin:auto}}
+.marquee{border-block:1px solid var(--line);background:var(--soft);overflow:hidden;white-space:nowrap;padding:15px 0}
+.marquee div{display:inline-block;animation:slide 28s linear infinite;font-family:Outfit;font-weight:700;font-size:1.2rem;color:#3b4a6b}
+.marquee span{margin:0 24px}.marquee em{font-style:normal;color:var(--blue)}
+@keyframes slide{to{transform:translateX(-50%)}}
+section{padding:88px 0}
+.eyebrow{font-weight:800;color:var(--blue);letter-spacing:.14em;text-transform:uppercase;font-size:.78rem;margin-bottom:14px}
+.sec-title{font-size:clamp(2rem,4.4vw,3.2rem);font-weight:900;max-width:760px}
+.sec-sub{color:var(--muted);font-size:1.06rem;max-width:650px;margin-top:16px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:45px}
+.card{position:relative;border:1px solid var(--line);border-radius:var(--radius);padding:32px 28px;background:#fff;transition:transform .3s,box-shadow .3s;overflow:hidden}
+.card:hover{transform:translateY(-7px);box-shadow:0 30px 50px -28px rgba(16,19,26,.3)}
+.card:before{content:"";position:absolute;inset:0 0 auto;height:5px;background:var(--c)}
+.ico{width:56px;height:56px;border-radius:18px;display:grid;place-items:center;font-size:1.7rem;background:color-mix(in srgb,var(--c) 14%,white);margin-bottom:20px}
+.card h3{font-size:1.45rem;margin-bottom:10px}
+.card p{color:var(--muted)}
+.tag{display:inline-block;margin-top:17px;font-weight:800;font-size:.8rem;color:var(--c);background:color-mix(in srgb,var(--c) 12%,white);padding:5px 12px;border-radius:999px}
+@media(max-width:860px){.cards{grid-template-columns:1fr}}
+.planner-bg{background:linear-gradient(180deg,#f5f8ff,#fff)}
+.planner{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:42px}
+.panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:28px;box-shadow:0 24px 50px -34px rgba(66,133,244,.55)}
+.panel h3{font-size:1.3rem;margin-bottom:16px}
+label{display:block;font-weight:700;font-size:.88rem;margin:14px 0 6px}
+input,select{width:100%;padding:13px 14px;border-radius:13px;border:1.5px solid var(--line);font:inherit;background:#fff;outline:0}
+input:focus,select:focus{border-color:var(--blue)}
+.row{display:grid;grid-template-columns:1fr 1.6fr;gap:12px}
+.goals{list-style:none;display:grid;gap:10px;margin:18px 0;min-height:55px}
+.goals li{display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:14px;background:var(--soft);border-left:5px solid var(--c);overflow-wrap:anywhere}
+.goals li span{flex:1;font-weight:500}
+.goals li small{font-weight:800;color:var(--c);font-size:.72rem;text-transform:uppercase}
+.goals button{border:0;background:transparent;font-size:1.2rem;cursor:pointer;color:#98a1b5}
+.empty{color:var(--muted);text-align:center;padding:14px}
+.tabs{display:flex;gap:8px;margin-bottom:14px;flex-wrap:wrap}
+.tab{padding:9px 14px;border-radius:999px;border:1.5px solid var(--line);background:#fff;font-weight:700;cursor:pointer;font-family:Outfit}
+.tab.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.out{background:#0f1420;color:#dfe7ff;border-radius:16px;padding:20px;font-size:.9rem;min-height:220px;white-space:pre-wrap;line-height:1.65;overflow-wrap:anywhere}
+.copy-row{display:flex;gap:10px;margin-top:14px;align-items:center;flex-wrap:wrap}
+.ok{color:var(--green);font-weight:700;opacity:0;transition:opacity .3s}
+.ok.show{opacity:1}
+@media(max-width:900px){.planner{grid-template-columns:1fr}.row{grid-template-columns:1fr}}
+.steps{margin-top:45px;display:grid;gap:0;position:relative}
+.steps:before{content:"";position:absolute;left:27px;top:10px;bottom:10px;width:3px;background:var(--grad);border-radius:3px}
+.step{display:grid;grid-template-columns:56px 1fr;gap:25px;padding:16px 0}
+.num{width:56px;height:56px;border-radius:50%;background:#fff;border:3px solid var(--c);display:grid;place-items:center;font-family:Outfit;font-weight:900;font-size:1.2rem;color:var(--c);position:relative;z-index:1}
+.step h3{font-size:1.3rem;margin-bottom:5px}
+.step p{color:var(--muted);max-width:650px}
+.poster-wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:55px;align-items:center}
+.poster{border-radius:26px;overflow:hidden;border:1px solid var(--line);box-shadow:0 40px 70px -40px rgba(66,133,244,.7);transform:rotate(-2deg);transition:transform .4s;background:white;padding:32px;text-align:center;min-height:360px;display:flex;flex-direction:column;justify-content:center;align-items:center}
+.poster:hover{transform:rotate(0) scale(1.02)}
+.poster .poster-star{font-size:4rem;line-height:1.3}
+.poster h3{font-size:2.3rem;font-weight:900;margin:12px 0}
+.poster p{color:var(--muted);font-weight:600}
+.poster .poster-date{margin-top:22px;background:var(--soft);padding:12px 18px;border-radius:14px;font-weight:800}
+.perks{list-style:none;margin-top:24px;display:grid;gap:13px}
+.perks li{display:flex;gap:13px;align-items:flex-start;font-weight:500}
+.perks b{flex:none;width:27px;height:27px;border-radius:50%;background:var(--green);color:#fff;display:grid;place-items:center;font-size:.85rem;margin-top:2px}
+@media(max-width:860px){.poster-wrap{grid-template-columns:1fr}.poster{transform:none}}
+.host{background:var(--soft)}
+.host-card{margin-top:32px;background:#fff;border:1px solid var(--line);border-radius:24px;padding:28px;display:flex;gap:22px;align-items:center;flex-wrap:wrap}
+.avatar{width:76px;height:76px;border-radius:50%;background:var(--grad);display:grid;place-items:center;color:white;font-family:Outfit;font-size:2rem;font-weight:900;flex:none}
+.host-info h3{font-size:1.5rem}
+.host-info p{color:var(--muted);margin-top:4px}
+.gid{display:inline-block;margin-top:9px;padding:5px 11px;background:var(--soft);border-radius:999px;font-weight:800;font-size:.82rem}
+.details-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:28px}
+.detail{background:#fff;border:1px solid var(--line);padding:20px;border-radius:17px}
+.detail strong{display:block;font-family:Outfit;font-size:1.05rem;margin-bottom:4px}
+.detail span{color:var(--muted);font-size:.9rem}
+@media(max-width:700px){.details-grid{grid-template-columns:1fr}}
+details{border:1px solid var(--line);border-radius:17px;padding:19px 22px;margin-top:13px;background:#fff}
+summary{cursor:pointer;font-family:Outfit;font-weight:800;font-size:1.08rem;list-style:none;display:flex;justify-content:space-between;gap:15px}
+summary:after{content:"+";color:var(--blue);font-size:1.5rem;line-height:1}
+details[open] summary:after{content:"−"}
+details p{margin-top:12px;color:var(--muted)}
+.final{background:var(--ink);color:#fff;border-radius:32px;padding:72px 35px;text-align:center;position:relative;overflow:hidden}
+.final:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 15% 20%,rgba(66,133,244,.45),transparent 40%),radial-gradient(circle at 85% 80%,rgba(234,67,53,.35),transparent 40%),radial-gradient(circle at 70% 10%,rgba(251,188,4,.25),transparent 35%)}
+.final>*{position:relative}
+.final h2{font-size:clamp(2.2rem,5vw,4rem);font-weight:900}
+.final p{max-width:580px;margin:18px auto 26px;color:#c3cce3}
+.final .btn-row{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+.final .btn-ghost{background:transparent;border-color:#596174;color:white}
+.tri{display:flex;gap:9px;justify-content:center;margin-top:25px;font-family:Outfit;font-weight:800;font-size:1.08rem;flex-wrap:wrap}
+footer{padding:45px 0 55px;color:var(--muted);font-size:.88rem}
+.foot{display:flex;justify-content:space-between;gap:22px;flex-wrap:wrap;align-items:center}
+.disc{max-width:650px;font-size:.78rem}
+.footer-links{display:flex;gap:15px;flex-wrap:wrap;margin-top:12px;font-weight:700}
+.footer-links a{color:var(--blue)}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .75s,transform .75s}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+
+<body>
+<div class="frame" aria-hidden="true"></div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4285F4"/>
+      <stop offset=".35" stop-color="#34A853"/>
+      <stop offset=".6" stop-color="#FBBC04"/>
+      <stop offset=".8" stop-color="#EA4335"/>
+      <stop offset="1" stop-color="#9B72CB"/>
+    </linearGradient>
+    <symbol id="spark" viewBox="0 0 24 24">
+      <path fill="url(#g)" d="M12 0C12 6.6 17.4 12 24 12 17.4 12 12 17.4 12 24 12 17.4 6.6 12 0 12 6.6 12 12 6.6 12 0Z"/>
+    </symbol>
+  </defs>
+</svg>
+
+<nav>
+  <div class="wrap nav-in">
+    <a href="#top" class="brand" aria-label="MY 2027 home">
+  <img src="logo.png" alt="MY 2027 Logo">
+  <span>#TeamGemini</span>
+</a>
+    <div class="links">
+      <a href="#about">About</a>
+      <a href="#tools">Tools</a>
+      <a href="#planner">2027 Planner</a>
+      <a href="#details">Event Details</a>
+      <a href="#faq">FAQ</a>
+    </div>
+    <a class="btn btn-primary" href="#register">Join the night</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="blob b1"></div>
+  <div class="blob b2"></div>
+  <div class="blob b3"></div>
+
+  <div class="wrap hero-grid">
+    <div>
+      <div class="pill"><i></i> A Google Student Ambassador Community Session</div>
+      <h1 class="display">
+        <small>MY 2027:</small>
+        Make It<br><span class="grad-text">Happen Night</span>
+      </h1>
+      <p class="lead">
+        Your goals. Your vision. Your 2027. Plan your year with Gemini,
+        build a vision board with Nano Banana and create a motivational
+        track with Lyria.
+      </p>
+
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://docs.google.com/forms/d/e/1FAIpQLSe7X_nkVHJtFU_i7SMOMxBE7XIfjy-XVAbc30adoJ8Kh_T3yw/viewform?usp=sharing&amp;ouid=111387877436321222547" target="_blank" rel="noopener noreferrer">
+          Register now →
+        </a>
+        <a class="btn btn-ghost" href="#planner">Try the 2027 planner</a>
+      </div>
+
+      <div class="event-meta">
+        <div class="meta">📅 15 December 2026</div>
+        <div class="meta">🕖 7:00 PM IST</div>
+        <div class="meta">💻 Online · Google Meet</div>
+      </div>
+
+      <div id="countdown" class="count" aria-live="polite"></div>
+    </div>
+
+    <div class="hero-art" aria-hidden="true">
+      <svg class="star" viewBox="0 0 24 24"><use href="#spark"/></svg>
+      <div class="chip c1">🚀 Imagine it.</div>
+      <div class="chip c2">🎨 Create it.</div>
+      <div class="chip c3">🎵 Make it happen.</div>
+    </div>
+  </div>
+</header>
+
+<div class="marquee" aria-hidden="true">
+  <div>
+    <span>Imagine it</span><em>✦</em><span>Create it</span><em>✦</em><span>Make it happen</span><em>✦</em>
+    <span>Plan with Gemini</span><em>✦</em><span>Vision board with Nano Banana</span><em>✦</em><span>Music with Lyria</span><em>✦</em>
+    <span>Imagine it</span><em>✦</em><span>Create it</span><em>✦</em><span>Make it happen</span><em>✦</em>
+    <span>Plan with Gemini</span><em>✦</em><span>Vision board with Nano Banana</span><em>✦</em><span>Music with Lyria</span><em>✦</em>
+  </div>
+</div>
+
+<section id="about">
+  <div class="wrap reveal">
+    <div class="eyebrow">What is this?</div>
+    <h2 class="sec-title display">
+      One night to turn <span class="grad-text">big dreams</span> into a real 2027 plan.
+    </h2>
+    <p class="sec-sub">
+      MY 2027: Make It Happen Night is an interactive online community
+      session hosted by Garima, a Google Student Ambassador. Explore
+      creative ways to plan your goals, visualize your future and give
+      your ambitions a soundtrack.
+    </p>
+  </div>
+</section>
+
+<section id="tools" style="padding-top:0">
+  <div class="wrap">
+    <div class="cards">
+      <article class="card reveal" style="--c:var(--blue)">
+        <div class="ico">🧭</div>
+        <h3>Plan with Gemini</h3>
+        <p>Break your biggest goals into monthly milestones, habits and weekly actions you can realistically follow.</p>
+        <span class="tag">Step 1 · Plan</span>
+      </article>
+
+      <article class="card reveal" style="--c:var(--yellow)">
+        <div class="ico">🍌</div>
+        <h3>Vision board with Nano Banana</h3>
+        <p>Turn your ideas and ambitions into a creative visual representation of the year you want to build.</p>
+        <span class="tag" style="color:#a87800">Step 2 · Visualize</span>
+      </article>
+
+      <article class="card reveal" style="--c:var(--red)">
+        <div class="ico">🎶</div>
+        <h3>Motivational track with Lyria</h3>
+        <p>Explore AI-powered music creation and give your 2027 goals an uplifting soundtrack.</p>
+        <span class="tag">Step 3 · Create</span>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="planner" class="planner-bg">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="eyebrow">Interactive experience</div>
+      <h2 class="sec-title display">Start your <span class="grad-text">2027 planner</span> right now.</h2>
+      <p class="sec-sub">
+        Add your goals and generate ready-to-use prompts for Gemini,
+        Nano Banana and Lyria. Your planner stays in your browser.
+      </p>
+    </div>
+
+    <div class="planner reveal">
+      <div class="panel">
+        <h3>1. Your goals</h3>
+
+        <label for="name">Your name</label>
+        <input id="name" placeholder="e.g. Garima" autocomplete="given-name">
+
+        <div class="row">
+          <div>
+            <label for="cat">Area</label>
+            <select id="cat">
+              <option value="Career">Career</option>
+              <option value="Skills">Skills</option>
+              <option value="Health">Health</option>
+              <option value="Creative">Creative</option>
+              <option value="Money">Money</option>
+              <option value="Travel">Travel</option>
+            </select>
+          </div>
+          <div>
+            <label for="goal">Goal</label>
+            <input id="goal" placeholder="e.g. Land a tech internship">
+          </div>
+        </div>
+
+        <button class="btn btn-primary" id="add" type="button" style="margin-top:16px">+ Add goal</button>
+        <ul class="goals" id="goals" aria-live="polite"></ul>
+      </div>
+
+      <div class="panel">
+        <h3>2. Your creative prompts</h3>
+        <div class="tabs" role="tablist" aria-label="Choose a prompt">
+          <button class="tab on" type="button" data-k="gemini">Gemini plan</button>
+          <button class="tab" type="button" data-k="nano">Nano Banana</button>
+          <button class="tab" type="button" data-k="lyria">Lyria track</button>
+        </div>
+        <div class="out" id="out" aria-live="polite"></div>
+        <div class="copy-row">
+          <button class="btn btn-ghost" id="copy" type="button">Copy prompt</button>
+          <span class="ok" id="ok" role="status">Copied!</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="journey">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="eyebrow">The experience</div>
+      <h2 class="sec-title display">How the evening <span class="grad-text">unfolds</span>.</h2>
+      <p class="sec-sub">A guided, hands-on session where you will create something of your own.</p>
+    </div>
+
+    <div class="steps">
+      <div class="step reveal" style="--c:var(--blue)">
+        <div class="num">1</div>
+        <div><h3>Welcome and goal setting</h3><p>Meet fellow participants and start thinking about what you want your 2027 to look like.</p></div>
+      </div>
+      <div class="step reveal" style="--c:var(--green)">
+        <div class="num">2</div>
+        <div><h3>Plan your year with Gemini</h3><p>Turn your goals into a practical roadmap with milestones, habits and first steps.</p></div>
+      </div>
+      <div class="step reveal" style="--c:var(--yellow)">
+        <div class="num">3</div>
+        <div><h3>Create your vision board</h3><p>Use Nano Banana to visually bring your 2027 ideas and ambitions to life.</p></div>
+      </div>
+      <div class="step reveal" style="--c:var(--red)">
+        <div class="num">4</div>
+        <div><h3>Make your motivational track</h3><p>Explore Lyria and create a musical expression of your goals and aspirations.</p></div>
+      </div>
+      <div class="step reveal" style="--c:var(--purple)">
+        <div class="num">5</div>
+        <div><h3>Share and celebrate</h3><p>Showcase your creations, celebrate ideas and leave with a fresh perspective on your year.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="background:var(--soft)">
+  <div class="wrap poster-wrap">
+    <div class="poster reveal">
+      <div class="poster-star"><span class="grad-text">✦</span></div>
+      <p style="font-weight:800;letter-spacing:.13em;color:var(--blue)">#TEAMGEMINI PRESENTS</p>
+      <h3>MY 2027:<br><span class="grad-text">MAKE IT HAPPEN</span></h3>
+      <p>Imagine it. Create it. Make it happen.</p>
+      <div class="poster-date">15 DECEMBER 2026 · 7:00 PM IST</div>
+      <p style="margin-top:14px">ONLINE · GOOGLE MEET</p>
+    </div>
+
+    <div class="reveal">
+      <div class="eyebrow">Why join?</div>
+      <h2 class="sec-title display">Leave with more than <span class="grad-text">motivation</span>.</h2>
+      <ul class="perks">
+        <li><b>✓</b>A practical 2027 roadmap built around your goals.</li>
+        <li><b>✓</b>A creative vision board representing your ambitions.</li>
+        <li><b>✓</b>An opportunity to experiment with AI-powered music creation.</li>
+        <li><b>✓</b>Hands-on experience exploring Google's AI tools.</li>
+        <li><b>✓</b>A chance to have your creation recognised as the <strong>TOP ENTRY</strong>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="details">
+  <div class="wrap reveal">
+    <div class="eyebrow">Save the date</div>
+    <h2 class="sec-title display">Everything you need to <span class="grad-text">know.</span></h2>
+    <p class="sec-sub">Make sure you complete the registration and pre-session survey before joining.</p>
+
+    <div class="details-grid">
+      <div class="detail">
+        <strong>📅 Date</strong>
+        <span>Tuesday, 15 December 2026</span>
+      </div>
+      <div class="detail">
+        <strong>🕖 Time</strong>
+        <span>7:00 PM IST</span>
+      </div>
+      <div class="detail">
+        <strong>💻 Venue</strong>
+        <span>Online · Google Meet</span>
+      </div>
+    </div>
+
+    <div class="host-card">
+      <div class="avatar">G</div>
+      <div class="host-info">
+        <h3>Hosted by Garima</h3>
+        <p>Google Student Ambassador · #TeamGemini</p>
+        <span class="gid">GID: 18737</span>
+        <p>Email: <a href="mailto:garima2874@gmail.com">garima2874@gmail.com</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="participation" style="padding-top:0">
+  <div class="wrap reveal">
+    <div class="eyebrow">Before you join</div>
+    <h2 class="sec-title display">A quick <span class="grad-text">checklist</span>.</h2>
+    <div class="cards">
+      <article class="card" style="--c:var(--blue)">
+        <div class="ico">📝</div>
+        <h3>1. Register</h3>
+        <p>Fill out the event registration form with your details.</p>
+        <a class="tag" href="https://docs.google.com/forms/d/e/1FAIpQLSe7X_nkVHJtFU_i7SMOMxBE7XIfjy-XVAbc30adoJ8Kh_T3yw/viewform?usp=sharing&amp;ouid=111387877436321222547" target="_blank" rel="noopener noreferrer">Open registration →</a>
+      </article>
+      <article class="card" style="--c:var(--green)">
+        <div class="ico">📋</div>
+        <h3>2. Complete the pre-survey</h3>
+        <p>Complete the mandatory pre-session survey before the event. Use the same email ID for the pre- and post-session surveys. When filling in the pre-survey, enter these Ambassador details:</p>
+        <p><strong>Ambassador Name:</strong> Garima<br><strong>Ambassador Email:</strong> garima2874@gmail.com<br><strong>GID:</strong> 18737</p>
+        <a class="tag" href="https://producttrialsurvey.geministudentambassador.com/" target="_blank" rel="noopener noreferrer">Open pre-survey →</a>
+      </article>
+      <article class="card" style="--c:var(--yellow)">
+        <div class="ico">💻</div>
+        <h3>3. Join the session</h3>
+        <p>Keep your device and Google account ready. Event joining details will be shared with registered participants through the event communication channel.</p>
+        <span class="tag" style="color:#a87800">See you there!</span>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section style="background:var(--soft)">
+  <div class="wrap reveal">
+    <div class="eyebrow">Participation recognition</div>
+    <h2 class="sec-title display">Create. Participate. <span class="grad-text">Get recognised.</span></h2>
+    <div class="cards">
+      <article class="card" style="--c:var(--blue)">
+        <div class="ico">🏅</div>
+        <h3>Participation certificate</h3>
+        <p>Official Google Participation Certificate eligibility is subject to completing both required surveys using the same email ID and meeting the event's attendance-duration requirements.</p>
+      </article>
+      <article class="card" style="--c:var(--yellow)">
+        <div class="ico">⭐</div>
+        <h3>TOP ENTRY</h3>
+        <p>One outstanding creation will receive special recognition as the TOP ENTRY. Bring your creativity and make your work stand out.</p>
+      </article>
+      <article class="card" style="--c:var(--green)">
+        <div class="ico">🚀</div>
+        <h3>Learn by creating</h3>
+        <p>Explore practical ways to use AI tools for planning, visual storytelling and creative experimentation.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap" style="max-width:850px">
+    <div class="reveal">
+      <div class="eyebrow">Questions</div>
+      <h2 class="sec-title display">Good to know.</h2>
+    </div>
+
+    <details class="reveal">
+      <summary>Who can join?</summary>
+      <p>Students interested in planning their goals and exploring creative AI tools are welcome to register.</p>
+    </details>
+
+    <details class="reveal">
+      <summary>What should I bring?</summary>
+      <p>A laptop or phone, a Google account, a stable internet connection and a few ideas about what you want to achieve in 2027. Headphones are recommended.</p>
+    </details>
+
+    <details class="reveal">
+      <summary>Do I need a paid account?</summary>
+      <p>Tool and feature availability can vary by account, region and product access. Please check access to the relevant tools before the session. The activities may be adapted depending on availability.</p>
+    </details>
+
+    <details class="reveal">
+      <summary>Is the pre-session survey compulsory?</summary>
+      <p>Yes. Complete the pre-session survey before joining. For certificate eligibility, complete the post-session survey as well, using the same email ID for both surveys.</p>
+    </details>
+
+    <details class="reveal">
+      <summary>How will I receive the Google Meet link?</summary>
+      <p>Joining details and event updates will be shared with registered participants through the event communication channel. Please do not expect the private meeting link to be displayed on this public page.</p>
+    </details>
+
+    <details class="reveal">
+      <summary>How can I qualify for the participation certificate?</summary>
+      <p>Certificate eligibility depends on completing the pre- and post-session surveys with the same email ID and attending for the required duration. Please follow the instructions shared during the session.</p>
+    </details>
+
+    <details class="reveal">
+      <summary>Will there be a winner?</summary>
+      <p>One outstanding creation will be recognised as the TOP ENTRY.</p>
+    </details>
+  </div>
+</section>
+
+<section id="register" style="padding-top:0">
+  <div class="wrap">
+    <div class="final reveal">
+      <h2 class="display">Your 2027 starts with an idea.</h2>
+      <p>
+        Don't just make resolutions. Give your goals a plan, a picture
+        and a soundtrack. Join us on 15 December!
+      </p>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="https://docs.google.com/forms/d/e/1FAIpQLSe7X_nkVHJtFU_i7SMOMxBE7XIfjy-XVAbc30adoJ8Kh_T3yw/viewform?usp=sharing&amp;ouid=111387877436321222547" target="_blank" rel="noopener noreferrer">
+          Register for the event →
+        </a>
+        <a class="btn btn-ghost" href="https://producttrialsurvey.geministudentambassador.com/" target="_blank" rel="noopener noreferrer">
+          Complete pre-survey
+        </a>
+      </div>
+      <div class="tri">
+        <span>Imagine it.</span>
+        <span>Create it.</span>
+        <span class="grad-text">Make it happen.</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot">
+    <div>
+      <div class="brand">
+  <img src="logo.png" alt="MY 2027 Logo">
+  <span>#TeamGemini</span>
+</div>
+      <div class="footer-links">
+        <a href="https://unstop.com/p/my-2027-make-it-happen-night-google-student-ambassador-garima-1856625" target="_blank" rel="noopener noreferrer">Event on Unstop ↗</a>
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLSe7X_nkVHJtFU_i7SMOMxBE7XIfjy-XVAbc30adoJ8Kh_T3yw/viewform?usp=sharing&amp;ouid=111387877436321222547" target="_blank" rel="noopener noreferrer">Registration ↗</a>
+        <a href="https://producttrialsurvey.geministudentambassador.com/" target="_blank" rel="noopener noreferrer">Pre-survey ↗</a>
+      </div>
+    </div>
+    <p class="disc">
+      Hosted by Garima, Google Student Ambassador (GID 18737).
+      Ambassador Email: garima2874@gmail.com.
+      This is a community event page and is not an official Google website
+      or a statement that Google is the event organiser. Google, Gemini
+      and related marks belong to Google LLC. Product and feature
+      availability may vary.
+    </p>
+  </div>
+</footer>
+
+<script>
+/* Event configuration */
+const EVENT_DATE = "2026-12-15T19:00:00+05:30";
+const REGISTER_URL = "https://docs.google.com/forms/d/e/1FAIpQLSe7X_nkVHJtFU_i7SMOMxBE7XIfjy-XVAbc30adoJ8Kh_T3yw/viewform?usp=sharing&ouid=111387877436321222547";
+const PRESURVEY_URL = "https://producttrialsurvey.geministudentambassador.com/";
+const UNSOTP_URL = "https://unstop.com/p/my-2027-make-it-happen-night-google-student-ambassador-garima-1856625";
+
+/* Countdown */
+const cd = document.getElementById("countdown");
+const eventTime = new Date(EVENT_DATE).getTime();
+
+function tick(){
+  const remaining = eventTime - Date.now();
+
+  if(remaining <= 0){
+    cd.className = "soon";
+    cd.textContent = remaining > -86400000
+      ? "The event is underway or has just started!"
+      : "Thank you for being part of MY 2027: Make It Happen Night!";
+    return;
+  }
+
+  const units = [
+    ["Days",86400000],
+    ["Hours",3600000],
+    ["Mins",60000],
+    ["Secs",1000]
+  ];
+
+  let r = remaining;
+  cd.className = "count";
+  cd.innerHTML = units.map(([label,ms])=>{
+    const value = Math.floor(r/ms);
+    r -= value*ms;
+    return `<div class="cell"><b>${String(value).padStart(2,"0")}</b><span>${label}</span></div>`;
+  }).join("");
+}
+
+tick();
+setInterval(tick,1000);
+
+/* Scroll reveal */
+if("IntersectionObserver" in window){
+  const io = new IntersectionObserver(entries=>{
+    entries.forEach(entry=>{
+      if(entry.isIntersecting){
+        entry.target.classList.add("in");
+        io.unobserve(entry.target);
+      }
+    });
+  },{threshold:.12});
+
+  document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
+}else{
+  document.querySelectorAll(".reveal").forEach(el=>el.classList.add("in"));
+}
+
+/* Interactive 2027 planner */
+const colors = {
+  Career:"#4285F4",
+  Skills:"#34A853",
+  Health:"#EA4335",
+  Creative:"#9B72CB",
+  Money:"#FBBC04",
+  Travel:"#e8710a"
+};
+
+let goals = [];
+let mode = "gemini";
+
+const $ = id => document.getElementById(id);
+
+try{
+  goals = JSON.parse(localStorage.getItem("goals2027") || "[]");
+  if(!Array.isArray(goals)) goals = [];
+  $("name").value = localStorage.getItem("name2027") || "";
+}catch(error){
+  goals = [];
+}
+
+function save(){
+  try{
+    localStorage.setItem("goals2027",JSON.stringify(goals));
+    localStorage.setItem("name2027",$("name").value);
+  }catch(error){
+    /* Planner still works if browser storage is unavailable. */
+  }
+}
+
+function esc(value){
+  return String(value).replace(/[&<>"']/g,char=>({
+    "&":"&amp;",
+    "<":"&lt;",
+    ">":"&gt;",
+    '"':"&quot;",
+    "'":"&#39;"
+  }[char]));
+}
+
+function render(){
+  $("goals").innerHTML = goals.length
+    ? goals.map((goal,index)=>`
+      <li style="--c:${colors[goal.cat] || "#4285F4"}">
+        <small>${esc(goal.cat)}</small>
+        <span>${esc(goal.text)}</span>
+        <button type="button" aria-label="Remove goal" data-i="${index}">&times;</button>
+      </li>
+    `).join("")
+    : '<li class="empty" style="border:0;background:none">No goals yet. Add your first one above.</li>';
+
+  prompts();
+}
+
+function prompts(){
+  const name = $("name").value.trim() || "me";
+  const list = goals.length
+    ? goals.map((goal,index)=>`${index+1}. [${goal.cat}] ${goal.text}`).join("\n")
+    : "(Add your goals in the planner first)";
+
+  const themes = goals.length
+    ? goals.map(goal=>goal.text).join(", ")
+    : "my biggest goals and aspirations";
+
+  const promptSet = {
+    gemini:
+`Act as my practical 2027 planning coach. My name is ${name}.
+
+My goals for 2027:
+${list}
+
+Please:
+1. Break each goal into three measurable milestones.
+2. Create a realistic month-by-month roadmap from January to December.
+3. Suggest one small daily habit and one weekly review for each goal.
+4. Identify possible obstacles and how I can handle them.
+5. Help me prioritise instead of trying to do everything at once.
+
+Keep the plan realistic for a busy student. Make it actionable, clear and encouraging.`,
+
+    nano:
+`Create a vibrant, optimistic 2027 vision board for ${name}.
+
+My goals and aspirations:
+${themes}
+
+Visual direction:
+- A beautiful, cohesive collage-style composition.
+- Bright blue, yellow, red and green accents.
+- Clean, modern and inspiring design.
+- Include meaningful visual symbols representing my goals.
+- Use a balanced layout with a clear visual hierarchy.
+- Include the headline "MY 2027: MAKE IT HAPPEN".
+- Make it feel personal, ambitious and achievable.`,
+
+    lyria:
+`Create an uplifting motivational theme track for my 2027 journey.
+
+My goals and themes:
+${themes}
+
+Mood: hopeful, energetic, confident and inspiring.
+Style: modern pop-electronic with warm synths and an uplifting build.
+Create a memorable chorus around the idea:
+"Imagine it, create it, make it happen."
+
+The music should feel like the soundtrack to a year of learning, growth, courage and achievement.`
+  };
+
+  $("out").textContent = promptSet[mode];
+}
+
+$("add").addEventListener("click",()=>{
+  const text = $("goal").value.trim();
+
+  if(!text){
+    $("goal").focus();
+    return;
+  }
+
+  goals.push({
+    cat:$("cat").value,
+    text:text
+  });
+
+  $("goal").value = "";
+  save();
+  render();
+  $("goal").focus();
+});
+
+$("goal").addEventListener("keydown",event=>{
+  if(event.key === "Enter"){
+    $("add").click();
+  }
+});
+
+$("goals").addEventListener("click",event=>{
+  const button = event.target.closest("button[data-i]");
+  if(!button) return;
+
+  goals.splice(Number(button.dataset.i),1);
+  save();
+  render();
+});
+
+$("name").addEventListener("input",()=>{
+  save();
+  prompts();
+});
+
+document.querySelectorAll(".tab").forEach(tab=>{
+  tab.addEventListener("click",()=>{
+    document.querySelectorAll(".tab").forEach(item=>item.classList.remove("on"));
+    tab.classList.add("on");
+    mode = tab.dataset.k;
+    prompts();
+  });
+});
+
+$("copy").addEventListener("click",async()=>{
+  const text = $("out").textContent;
+  const status = $("ok");
+
+  try{
+    if(navigator.clipboard && window.isSecureContext){
+      await navigator.clipboard.writeText(text);
+    }else{
+      const temporary = document.createElement("textarea");
+      temporary.value = text;
+      temporary.style.position = "fixed";
+      temporary.style.opacity = "0";
+      document.body.appendChild(temporary);
+      temporary.select();
+
+      const copied = document.execCommand("copy");
+      temporary.remove();
+
+      if(!copied) throw new Error("Copy failed");
+    }
+
+    status.textContent = "Copied!";
+    status.classList.add("show");
+  }catch(error){
+    status.textContent = "Select and copy the prompt manually.";
+    status.classList.add("show");
+  }
+
+  setTimeout(()=>status.classList.remove("show"),2500);
+});
+
+/* Initialise planner */
+render();
+</script>
+</body>
+</html>

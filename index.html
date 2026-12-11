@@ -1,0 +1,418 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My 2027: Make It Happen Night | Team Gemini</title>
+<meta name="description" content="Plan your 2027 with Gemini, build a vision board with Nano Banana and make a motivational track with Lyria. A Google Student Ambassador event.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --blue:#4285F4; --red:#EA4335; --yellow:#FBBC04; --green:#34A853; --purple:#9B72CB;
+  --ink:#10131a; --muted:#5b6475; --line:#e6e9f0; --bg:#ffffff; --soft:#f5f8ff;
+  --grad:linear-gradient(90deg,#4285F4 0%,#34A853 28%,#FBBC04 52%,#EA4335 76%,#9B72CB 100%);
+  --radius:22px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;overflow-x:hidden}
+h1,h2,h3,.display{font-family:Outfit,Inter,sans-serif;line-height:1.05;letter-spacing:-.02em}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1120px,92%);margin:auto}
+.grad-text{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;background-size:200% 100%;animation:shift 8s linear infinite}
+@keyframes shift{to{background-position:200% 0}}
+
+/* top rainbow border like the poster */
+.frame{position:fixed;inset:0;border:3px solid transparent;border-image:linear-gradient(135deg,#4285F4,#4285F4 55%,#FBBC04 80%,#EA4335) 1;pointer-events:none;z-index:50;opacity:.9}
+
+/* nav */
+nav{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.82);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;height:68px}
+.brand{display:flex;align-items:center;gap:10px;font-family:Outfit;font-weight:700;font-size:1.05rem}
+.brand img{height:34px;width:auto}
+.brand svg{height:30px;width:30px}
+.links{display:flex;gap:26px;font-weight:500;font-size:.95rem;color:var(--muted)}
+.links a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 24px;border-radius:999px;font-weight:600;font-family:Outfit;font-size:1rem;border:0;cursor:pointer;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:var(--blue);color:#fff;box-shadow:0 10px 26px -8px rgba(66,133,244,.7)}
+.btn-ghost{background:#fff;border:1.5px solid var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--blue)}
+@media(max-width:820px){.links{display:none}}
+
+/* hero */
+.hero{position:relative;padding:76px 0 90px;overflow:hidden}
+.blob{position:absolute;border-radius:50%;filter:blur(70px);opacity:.35;z-index:-1}
+.b1{width:420px;height:420px;background:#cfe0ff;top:-80px;right:-80px}
+.b2{width:340px;height:340px;background:#ffe8a8;bottom:-60px;left:-60px}
+.b3{width:300px;height:300px;background:#f9d0cc;top:40%;left:40%;opacity:.22}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:8px;background:var(--soft);border:1px solid #dbe6ff;color:#2a56c6;padding:7px 15px;border-radius:999px;font-weight:600;font-size:.85rem;margin-bottom:22px}
+.pill i{width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 0 0 rgba(52,168,83,.6);animation:ping 1.8s infinite}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(52,168,83,0)}100%{box-shadow:0 0 0 0 rgba(52,168,83,0)}}
+.hero h1{font-size:clamp(2.6rem,7vw,5.6rem);font-weight:800}
+.hero h1 small{display:block;font-size:.45em;font-weight:600;margin-bottom:6px}
+.hero .lead{font-size:1.2rem;color:var(--muted);max-width:540px;margin:24px 0 32px}
+.cta-row{display:flex;gap:14px;flex-wrap:wrap}
+.count{display:flex;gap:12px;margin-top:38px;flex-wrap:wrap}
+.cell{background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px 16px;min-width:76px;text-align:center;box-shadow:0 8px 24px -14px rgba(16,19,26,.25)}
+.cell b{display:block;font-family:Outfit;font-size:1.9rem}
+.cell span{font-size:.72rem;text-transform:uppercase;letter-spacing:.1em;color:var(--muted)}
+.soon{margin-top:38px;color:var(--muted);font-weight:500}
+.hero-art{position:relative;aspect-ratio:1;display:grid;place-items:center}
+.star{width:78%;animation:float 6s ease-in-out infinite;filter:drop-shadow(0 30px 40px rgba(66,133,244,.35))}
+@keyframes float{50%{transform:translateY(-16px) rotate(4deg)}}
+.chip{position:absolute;background:#fff;border:1px solid var(--line);padding:10px 16px;border-radius:16px;font-weight:600;font-family:Outfit;box-shadow:0 14px 30px -14px rgba(16,19,26,.35);animation:float 7s ease-in-out infinite}
+.c1{top:6%;left:0}.c2{top:46%;right:-2%;animation-delay:-2s}.c3{bottom:6%;left:8%;animation-delay:-4s}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr}.hero-art{max-width:380px;margin:auto}}
+
+/* marquee */
+.marquee{border-block:1px solid var(--line);background:var(--soft);overflow:hidden;white-space:nowrap;padding:16px 0}
+.marquee div{display:inline-block;animation:slide 28s linear infinite;font-family:Outfit;font-weight:700;font-size:1.3rem;color:#3b4a6b}
+.marquee span{margin:0 26px}
+.marquee em{font-style:normal;color:var(--blue)}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+section{padding:96px 0}
+.eyebrow{font-weight:700;color:var(--blue);letter-spacing:.14em;text-transform:uppercase;font-size:.8rem;margin-bottom:14px}
+.sec-title{font-size:clamp(2rem,4.4vw,3.2rem);font-weight:800;max-width:720px}
+.sec-sub{color:var(--muted);font-size:1.1rem;max-width:620px;margin-top:16px}
+
+/* pillars */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:52px}
+.card{position:relative;border:1px solid var(--line);border-radius:var(--radius);padding:34px 30px;background:#fff;transition:transform .3s,box-shadow .3s;overflow:hidden}
+.card:hover{transform:translateY(-8px);box-shadow:0 30px 50px -28px rgba(16,19,26,.3)}
+.card::before{content:"";position:absolute;inset:0 0 auto 0;height:5px;background:var(--c)}
+.ico{width:58px;height:58px;border-radius:18px;display:grid;place-items:center;font-size:1.7rem;background:color-mix(in srgb,var(--c) 14%,white);margin-bottom:22px}
+.card h3{font-size:1.5rem;margin-bottom:10px}
+.card p{color:var(--muted)}
+.tag{display:inline-block;margin-top:18px;font-weight:700;font-size:.82rem;color:var(--c);background:color-mix(in srgb,var(--c) 12%,white);padding:5px 12px;border-radius:999px}
+@media(max-width:860px){.cards{grid-template-columns:1fr}}
+
+/* planner */
+.planner-bg{background:linear-gradient(180deg,#f5f8ff,#fff)}
+.planner{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:48px}
+.panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:30px;box-shadow:0 24px 50px -34px rgba(66,133,244,.55)}
+.panel h3{font-size:1.3rem;margin-bottom:16px}
+label{display:block;font-weight:600;font-size:.88rem;margin:14px 0 6px}
+input,select,textarea{width:100%;padding:13px 15px;border-radius:14px;border:1.5px solid var(--line);font:inherit;background:#fff;outline:0;transition:border .2s}
+input:focus,select:focus,textarea:focus{border-color:var(--blue)}
+.row{display:grid;grid-template-columns:1fr 1.6fr;gap:12px}
+.goals{list-style:none;display:grid;gap:10px;margin:18px 0;min-height:60px}
+.goals li{display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:14px;background:var(--soft);border-left:5px solid var(--c);animation:pop .35s}
+@keyframes pop{from{opacity:0;transform:translateY(8px)}}
+.goals li span{flex:1;font-weight:500}
+.goals li small{font-weight:700;color:var(--c);font-size:.75rem;text-transform:uppercase;letter-spacing:.06em}
+.goals button{border:0;background:transparent;font-size:1.2rem;cursor:pointer;color:#98a1b5}
+.goals button:hover{color:var(--red)}
+.empty{color:var(--muted);text-align:center;padding:14px}
+.tabs{display:flex;gap:8px;margin-bottom:14px;flex-wrap:wrap}
+.tab{padding:9px 16px;border-radius:999px;border:1.5px solid var(--line);background:#fff;font-weight:600;cursor:pointer;font-family:Outfit}
+.tab.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.out{background:#0f1420;color:#dfe7ff;border-radius:16px;padding:20px;font-size:.93rem;min-height:210px;white-space:pre-wrap;line-height:1.65}
+.copy-row{display:flex;gap:10px;margin-top:14px;align-items:center;flex-wrap:wrap}
+.ok{color:var(--green);font-weight:600;opacity:0;transition:opacity .3s}
+.ok.show{opacity:1}
+@media(max-width:900px){.planner{grid-template-columns:1fr}.row{grid-template-columns:1fr}}
+
+/* timeline */
+.steps{margin-top:52px;display:grid;gap:0;position:relative}
+.steps::before{content:"";position:absolute;left:27px;top:10px;bottom:10px;width:3px;background:var(--grad);border-radius:3px}
+.step{display:grid;grid-template-columns:56px 1fr;gap:26px;padding:16px 0}
+.num{width:56px;height:56px;border-radius:50%;background:#fff;border:3px solid var(--c);display:grid;place-items:center;font-family:Outfit;font-weight:800;font-size:1.2rem;color:var(--c);position:relative;z-index:1}
+.step h3{font-size:1.35rem;margin-bottom:4px}
+.step p{color:var(--muted);max-width:620px}
+
+/* poster */
+.poster-wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
+.poster{border-radius:26px;overflow:hidden;border:1px solid var(--line);box-shadow:0 40px 70px -40px rgba(66,133,244,.7);transform:rotate(-2deg);transition:transform .4s;background:var(--soft);min-height:220px;display:grid;place-items:center;text-align:center;color:var(--muted);padding:20px}
+.poster:hover{transform:rotate(0) scale(1.02)}
+.poster img{display:block;width:100%;height:auto}
+.perks{list-style:none;margin-top:26px;display:grid;gap:14px}
+.perks li{display:flex;gap:14px;align-items:flex-start;font-weight:500}
+.perks b{flex:none;width:28px;height:28px;border-radius:50%;background:var(--green);color:#fff;display:grid;place-items:center;font-size:.85rem;margin-top:2px}
+@media(max-width:860px){.poster-wrap{grid-template-columns:1fr}}
+
+/* faq */
+details{border:1px solid var(--line);border-radius:18px;padding:20px 24px;margin-top:14px;background:#fff}
+summary{cursor:pointer;font-family:Outfit;font-weight:700;font-size:1.12rem;list-style:none;display:flex;justify-content:space-between}
+summary::after{content:"+";color:var(--blue);font-size:1.5rem;line-height:1}
+details[open] summary::after{content:"\2212"}
+details p{margin-top:12px;color:var(--muted)}
+
+/* final cta */
+.final{background:var(--ink);color:#fff;border-radius:34px;padding:76px 40px;text-align:center;position:relative;overflow:hidden}
+.final::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 15% 20%,rgba(66,133,244,.45),transparent 40%),radial-gradient(circle at 85% 80%,rgba(234,67,53,.35),transparent 40%),radial-gradient(circle at 70% 10%,rgba(251,188,4,.25),transparent 35%)}
+.final>*{position:relative}
+.final h2{font-size:clamp(2.2rem,5vw,4rem);font-weight:800}
+.final p{max-width:560px;margin:18px auto 30px;color:#c3cce3}
+.tri{display:flex;gap:6px;justify-content:center;margin-top:26px;font-family:Outfit;font-weight:700;font-size:1.15rem;flex-wrap:wrap}
+
+footer{padding:50px 0 60px;color:var(--muted);font-size:.9rem}
+.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
+.disc{max-width:620px;font-size:.8rem}
+
+.reveal{opacity:0;transform:translateY(34px);transition:opacity .8s,transform .8s}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="frame"></div>
+
+<!-- SVG sparkle symbol (generic four-point star) -->
+<svg width="0" height="0" style="position:absolute">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4285F4"/><stop offset=".35" stop-color="#34A853"/>
+      <stop offset=".6" stop-color="#FBBC04"/><stop offset=".8" stop-color="#EA4335"/><stop offset="1" stop-color="#9B72CB"/>
+    </linearGradient>
+    <symbol id="spark" viewBox="0 0 24 24"><path fill="url(#g)" d="M12 0C12 6.6 17.4 12 24 12 17.4 12 12 17.4 12 24 12 17.4 6.6 12 0 12 6.6 12 12 6.6 12 0Z"/></symbol>
+  </defs>
+</svg>
+
+<nav>
+  <div class="wrap nav-in">
+    <a href="#top" class="brand">
+      <!-- Put your official logo at assets/gsa-logo.png (falls back to the sparkle) -->
+      <img src="assets/gsa-logo.png" alt="Google Student Ambassador Program logo" onerror="this.replaceWith(Object.assign(document.createElementNS('http://www.w3.org/2000/svg','svg'),{innerHTML:'<use href=&quot;#spark&quot;/>'}))">
+      <span>Team Gemini</span>
+    </a>
+    <div class="links">
+      <a href="#about">About</a><a href="#tools">Tools</a><a href="#planner">Plan your 2027</a><a href="#journey">The night</a><a href="#faq">FAQ</a>
+    </div>
+    <a class="btn btn-primary" href="#register">Join the night</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+  <div class="wrap hero-grid">
+    <div>
+      <div class="pill"><i></i> Google Student Ambassador Program</div>
+      <h1 class="display"><small>My 2027:</small>Make It<br><span class="grad-text">Happen Night</span></h1>
+      <p class="lead">Your goals. Your vision. Your 2027. Plan your year with Gemini, build a vision board with Nano Banana and drop a motivational track made with Lyria.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#register">Bring your 2027 vision to life &rarr;</a>
+        <a class="btn btn-ghost" href="#planner">Try the 2027 planner</a>
+      </div>
+      <div id="countdown" class="count" aria-live="polite"></div>
+    </div>
+    <div class="hero-art">
+      <svg class="star" viewBox="0 0 24 24"><use href="#spark"/></svg>
+      <div class="chip c1">&#128640; Imagine it.</div>
+      <div class="chip c2">&#127912; Create it.</div>
+      <div class="chip c3">&#127925; Make it happen.</div>
+    </div>
+  </div>
+</header>
+
+<div class="marquee" aria-hidden="true">
+  <div>
+    <span>Imagine it</span><em>&#10022;</em><span>Create it</span><em>&#10022;</em><span>Make it happen</span><em>&#10022;</em>
+    <span>Plan with Gemini</span><em>&#10022;</em><span>Vision board with Nano Banana</span><em>&#10022;</em><span>Track with Lyria</span><em>&#10022;</em>
+    <span>Imagine it</span><em>&#10022;</em><span>Create it</span><em>&#10022;</em><span>Make it happen</span><em>&#10022;</em>
+    <span>Plan with Gemini</span><em>&#10022;</em><span>Vision board with Nano Banana</span><em>&#10022;</em><span>Track with Lyria</span><em>&#10022;</em>
+  </div>
+</div>
+
+<section id="about">
+  <div class="wrap reveal">
+    <div class="eyebrow">What is this?</div>
+    <h2 class="sec-title display">One night to turn <span class="grad-text">big dreams</span> into a real 2027 plan.</h2>
+    <p class="sec-sub">Make It Happen Night is a hands-on, creative session by your Google Student Ambassadors. You will leave with a goal plan, a vision board and your own motivational track, all made with Google's AI tools.</p>
+  </div>
+</section>
+
+<section id="tools" style="padding-top:0">
+  <div class="wrap">
+    <div class="cards">
+      <article class="card reveal" style="--c:var(--blue)">
+        <div class="ico">&#129517;</div>
+        <h3>Plan with Gemini</h3>
+        <p>Break your biggest goals into monthly milestones, habits and weekly actions you can really follow.</p>
+        <span class="tag">Step 1 &middot; Plan</span>
+      </article>
+      <article class="card reveal" style="--c:var(--yellow)">
+        <div class="ico">&#127820;</div>
+        <h3>Vision board with Nano Banana</h3>
+        <p>Turn your words into a vivid image of the year you want. See it, pin it, chase it.</p>
+        <span class="tag" style="color:#a87800">Step 2 &middot; Visualize</span>
+      </article>
+      <article class="card reveal" style="--c:var(--red)">
+        <div class="ico">&#127926;</div>
+        <h3>Motivational track with Lyria</h3>
+        <p>Generate your own theme song for 2027. Press play whenever you need a push.</p>
+        <span class="tag">Step 3 &middot; Feel it</span>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="planner" class="planner-bg">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="eyebrow">Interactive</div>
+      <h2 class="sec-title display">Start your <span class="grad-text">2027 planner</span> right now.</h2>
+      <p class="sec-sub">Add your goals, then copy ready-made prompts for Gemini, Nano Banana and Lyria. Nothing leaves your browser.</p>
+    </div>
+    <div class="planner reveal">
+      <div class="panel">
+        <h3>1. Your goals</h3>
+        <label for="name">Your name</label>
+        <input id="name" placeholder="e.g. Garima" autocomplete="given-name">
+        <div class="row">
+          <div><label for="cat">Area</label>
+            <select id="cat">
+              <option value="Career">Career</option><option value="Skills">Skills</option><option value="Health">Health</option>
+              <option value="Creative">Creative</option><option value="Money">Money</option><option value="Travel">Travel</option>
+            </select></div>
+          <div><label for="goal">Goal</label><input id="goal" placeholder="e.g. Land a tech internship"></div>
+        </div>
+        <button class="btn btn-primary" id="add" style="margin-top:16px">+ Add goal</button>
+        <ul class="goals" id="goals"></ul>
+      </div>
+      <div class="panel">
+        <h3>2. Your prompts</h3>
+        <div class="tabs">
+          <button class="tab on" data-k="gemini">Gemini plan</button>
+          <button class="tab" data-k="nano">Nano Banana</button>
+          <button class="tab" data-k="lyria">Lyria track</button>
+        </div>
+        <div class="out" id="out"></div>
+        <div class="copy-row">
+          <button class="btn btn-ghost" id="copy">Copy prompt</button>
+          <span class="ok" id="ok">Copied!</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="journey">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="eyebrow">The night</div>
+      <h2 class="sec-title display">How the evening <span class="grad-text">unfolds</span>.</h2>
+    </div>
+    <div class="steps">
+      <div class="step reveal" style="--c:var(--blue)"><div class="num">1</div><div><h3>Welcome and goal setting</h3><p>Meet your fellow students and your ambassadors, then write down what 2027 should look like.</p></div></div>
+      <div class="step reveal" style="--c:var(--green)"><div class="num">2</div><div><h3>Plan your year with Gemini</h3><p>Turn goals into a month-by-month roadmap with habits, deadlines and first steps.</p></div></div>
+      <div class="step reveal" style="--c:var(--yellow)"><div class="num">3</div><div><h3>Create your vision board</h3><p>Describe your 2027 and watch Nano Banana turn it into a board you will want on your wall.</p></div></div>
+      <div class="step reveal" style="--c:var(--red)"><div class="num">4</div><div><h3>Compose your motivational track</h3><p>Pick a mood, add your own words and let Lyria create the soundtrack to your year.</p></div></div>
+      <div class="step reveal" style="--c:var(--purple)"><div class="num">5</div><div><h3>Share and celebrate</h3><p>Show your creations, cheer each other on and walk out ready to make it happen.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section style="background:var(--soft)">
+  <div class="wrap poster-wrap">
+    <div class="poster reveal" id="posterBox">
+      <!-- Put the official poster at assets/poster.png -->
+      <img src="assets/poster.png" alt="My 2027: Make It Happen Night official poster" onerror="this.parentElement.innerHTML='Add your official poster as<br><b>assets/poster.png</b>'">
+    </div>
+    <div class="reveal">
+      <div class="eyebrow">Why come</div>
+      <h2 class="sec-title display">Leave with more than <span class="grad-text">motivation</span>.</h2>
+      <ul class="perks">
+        <li><b>&#10003;</b>A written 2027 roadmap you built yourself with Gemini</li>
+        <li><b>&#10003;</b>A personal vision board, ready to set as your wallpaper</li>
+        <li><b>&#10003;</b>Your own AI-made motivational track to replay all year</li>
+        <li><b>&#10003;</b>A community of students building the same future</li>
+        <li><b>&#10003;</b>Practical AI skills you can show on your resume</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap" style="max-width:820px">
+    <div class="reveal">
+      <div class="eyebrow">Questions</div>
+      <h2 class="sec-title display">Good to know.</h2>
+    </div>
+    <details class="reveal"><summary>Who can join?</summary><p>Any student who wants to plan a stronger 2027. No design, music or AI experience needed.</p></details>
+    <details class="reveal"><summary>What should I bring?</summary><p>A laptop or phone, headphones and a few honest goals for next year.</p></details>
+    <details class="reveal"><summary>Do I need a paid account for the tools?</summary><p>Bring a Google account. Availability of Gemini features can vary by account and region, so check ahead of the event.</p></details>
+    <details class="reveal"><summary>Is it free?</summary><p>Check the registration page for the latest details from the organizers.</p></details>
+  </div>
+</section>
+
+<section id="register" style="padding-top:0">
+  <div class="wrap">
+    <div class="final reveal">
+      <h2 class="display">Bring your 2027 vision to life!</h2>
+      <p>Seats are limited. Save your spot and show up with a goal worth chasing.</p>
+      <a class="btn btn-primary" id="regBtn" href="#">Register now &rarr;</a>
+      <div class="tri"><span>Imagine it.</span><span>Create it.</span><span class="grad-text">Make it happen.</span></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot">
+    <div class="brand"><svg><use href="#spark"/></svg><span>#TeamGemini</span></div>
+    <p class="disc">An event by Google Student Ambassadors. Google, Gemini and related marks belong to Google LLC. This is a community event page and not an official Google website.</p>
+  </div>
+</footer>
+
+<script>
+/* ====== EDIT THESE ====== */
+const EVENT_DATE = null;            // e.g. "2026-12-27T17:00:00+05:30"  (null = "date coming soon")
+const REGISTER_URL = "#register";   // paste your Google Form / Luma / Sessionize link here
+/* ======================== */
+
+document.getElementById('regBtn').href = REGISTER_URL;
+
+// countdown
+const cd = document.getElementById('countdown');
+function tick(){
+  if(!EVENT_DATE){ cd.className='soon'; cd.textContent='Date and venue announced soon. Stay tuned!'; return; }
+  const d = new Date(EVENT_DATE) - new Date();
+  if(d<=0){ cd.className='soon'; cd.textContent="It's happening now!"; return; }
+  const p=[['Days',86400000],['Hours',3600000],['Mins',60000],['Secs',1000]];
+  let r=d; cd.innerHTML=p.map(([l,m])=>{const v=Math.floor(r/m);r-=v*m;return `<div class="cell"><b>${String(v).padStart(2,'0')}</b><span>${l}</span></div>`}).join('');
+}
+tick(); setInterval(tick,1000);
+
+// reveal on scroll
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+// planner
+const colors={Career:'#4285F4',Skills:'#34A853',Health:'#EA4335',Creative:'#9B72CB',Money:'#FBBC04',Travel:'#e8710a'};
+let goals=[], mode='gemini';
+try{ goals=JSON.parse(localStorage.getItem('goals2027')||'[]'); document.getElementById('name').value=localStorage.getItem('name2027')||''; }catch(e){}
+const $=id=>document.getElementById(id);
+function save(){ try{localStorage.setItem('goals2027',JSON.stringify(goals));localStorage.setItem('name2027',$('name').value)}catch(e){} }
+function esc(s){return s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function render(){
+  $('goals').innerHTML = goals.length ? goals.map((g,i)=>`<li style="--c:${colors[g.cat]}"><small>${g.cat}</small><span>${esc(g.text)}</span><button aria-label="Remove goal" data-i="${i}">&times;</button></li>`).join('') : '<li class="empty" style="border:0;background:none">No goals yet. Add your first one above.</li>';
+  prompts();
+}
+function prompts(){
+  const n=$('name').value.trim()||'me';
+  const list=goals.length?goals.map((g,i)=>`${i+1}. [${g.cat}] ${g.text}`).join('\n'):'(add your goals on the left)';
+  const themes=goals.length?goals.map(g=>g.text).join(', '):'my biggest goals';
+  const P={
+    gemini:`Act as my 2027 planning coach. I'm ${n}, a student.\n\nMy goals for 2027:\n${list}\n\nPlease:\n- Turn each goal into 3 measurable milestones\n- Give me a month-by-month roadmap (Jan to Dec)\n- Suggest one small daily habit and one weekly review for each goal\n- Flag the biggest risks and how to handle them\nKeep it realistic for a busy student.`,
+    nano:`Create a vibrant, optimistic vision board for the year 2027 for ${n}. Collage style, bright blue, yellow, red and green accents, clean white background.\n\nInclude symbolic scenes for: ${themes}.\n\nAdd the headline "My 2027: Make It Happen" in bold modern lettering. Uplifting, cinematic and inspiring.`,
+    lyria:`Create a 60-second upbeat motivational track about chasing big goals in 2027.\n\nMood: hopeful, energetic, building to a triumphant chorus. Style: modern pop-electronic with live guitar and warm synths, 120 BPM.\n\nLyrics theme: ${themes}. Chorus hook: "Imagine it, create it, make it happen."`
+  };
+  $('out').textContent=P[mode];
+}
+$('add').onclick=()=>{ const t=$('goal').value.trim(); if(!t){$('goal').focus();return} goals.push({cat:$('cat').value,text:t}); $('goal').value=''; save(); render(); };
+$('goal').addEventListener('keydown',e=>{if(e.key==='Enter')$('add').click()});
+$('goals').onclick=e=>{const b=e.target.closest('button');if(!b)return;goals.splice(+b.dataset.i,1);save();render()};
+$('name').addEventListener('input',()=>{save();prompts()});
+document.querySelectorAll('.tab').forEach(t=>t.onclick=()=>{document.querySelectorAll('.tab').forEach(x=>x.classList.remove('on'));t.classList.add('on');mode=t.dataset.k;prompts()});
+$('copy').onclick=async()=>{
+  try{await navigator.clipboard.writeText($('out').textContent)}catch(e){const r=document.createRange();r.selectNodeContents($('out'));const s=getSelection();s.removeAllRanges();s.addRange(r);document.execCommand('copy')}
+  $('ok').classList.add('show');setTimeout(()=>$('ok').classList.remove('show'),1600);
+};
+render();
+</script>
+</body>
+</html>
